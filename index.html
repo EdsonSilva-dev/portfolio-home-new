@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Curator | Frontend Architect Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#111d23",
+              "secondary-fixed": "#d7e4ec",
+              "error": "#ffb4ab",
+              "surface-container-lowest": "#0e0e0e",
+              "surface-bright": "#393939",
+              "secondary-fixed-dim": "#bbc8d0",
+              "primary-container": "#00e5ff",
+              "on-tertiary-fixed-variant": "#454747",
+              "on-error-container": "#ffdad6",
+              "secondary": "#bbc8d0",
+              "tertiary": "#ececec",
+              "surface-container-highest": "#353534",
+              "on-surface-variant": "#bac9cc",
+              "on-background": "#e5e2e1",
+              "surface-dim": "#131313",
+              "on-secondary-container": "#aab7bf",
+              "primary-fixed": "#9cf0ff",
+              "on-tertiary": "#2f3131",
+              "inverse-on-surface": "#313030",
+              "surface-container-low": "#1c1b1b",
+              "primary": "#c3f5ff",
+              "on-surface": "#e5e2e1",
+              "on-secondary": "#263238",
+              "on-primary-fixed": "#001f24",
+              "outline": "#849396",
+              "primary-fixed-dim": "#00daf3",
+              "inverse-primary": "#006875",
+              "outline-variant": "#3b494c",
+              "tertiary-fixed": "#e2e2e2",
+              "surface-tint": "#00daf3",
+              "on-error": "#690005",
+              "tertiary-fixed-dim": "#c6c6c7",
+              "on-primary-fixed-variant": "#004f58",
+              "on-tertiary-container": "#575959",
+              "surface-container-high": "#2a2a2a",
+              "surface-variant": "#353534",
+              "on-primary-container": "#00626e",
+              "on-secondary-fixed-variant": "#3c494f",
+              "tertiary-container": "#d0d0d0",
+              "on-primary": "#00363d",
+              "on-tertiary-fixed": "#1a1c1c",
+              "inverse-surface": "#e5e2e1",
+              "background": "#131313",
+              "secondary-container": "#3c494f",
+              "error-container": "#93000a",
+              "surface-container": "#201f1f",
+              "surface": "#131313"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Inter', sans-serif;
+        }
+        .glass-nav {
+            background: rgba(19, 19, 19, 0.4);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/40 backdrop-blur-xl">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#00E5FF]">grid_view</span>
+<span class="text-2xl font-bold tracking-tighter text-[#F0F4F5] font-headline">The Curator</span>
+</div>
+<nav class="hidden md:flex items-center gap-8 font-headline font-bold tracking-tight">
+<a class="text-[#00E5FF] font-bold border-b-2 border-[#00E5FF] pb-1" href="#">Home</a>
+<a class="text-[#BAC9CC] hover:text-[#F0F4F5] transition-colors duration-300" href="#work">Work</a>
+<a class="text-[#BAC9CC] hover:text-[#F0F4F5] transition-colors duration-300" href="#stack">Stack</a>
+<a class="text-[#BAC9CC] hover:text-[#F0F4F5] transition-colors duration-300" href="#reach">Reach</a>
+</nav>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary-fixed px-6 py-2 rounded-md font-bold hover:opacity-90 transition-all active:scale-95 cubic-bezier(0.2,0,0,1)">
+                Hire Me
+            </button>
+</div>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex items-center px-8 max-w-7xl mx-auto overflow-hidden">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center w-full">
+<div class="md:col-span-8 z-10">
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-none mb-8">
+                        Building Digital <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Experiences</span> <br/>
+                        with Precision.
+                    </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-xl mb-10 leading-relaxed">
+                        I am a Frontend Architect dedicated to crafting high-performance, visually stunning interfaces. My work merges technical rigor with editorial aesthetics.
+                    </p>
+<div class="flex flex-wrap gap-6">
+<a class="bg-gradient-to-r from-primary to-primary-container text-on-primary-fixed px-8 py-4 rounded-md font-bold flex items-center gap-2 group transition-all" href="#work">
+                            See My Projects
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="border border-outline/30 text-on-surface px-8 py-4 rounded-md font-bold hover:bg-surface-container-highest transition-all" href="#reach">
+                            Get In Touch
+                        </a>
+</div>
+</div>
+<div class="md:col-span-4 relative hidden md:block">
+<!-- Architectural Background Detail -->
+<div class="absolute -right-20 -top-20 text-[240px] font-headline font-bold text-surface-container-highest opacity-10 select-none">
+                        2024
+                    </div>
+<div class="w-full aspect-[3/4] bg-surface-container-low rounded-xl overflow-hidden shadow-2xl relative">
+<img alt="Modern workspace" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Minimalist developer workspace with mechanical keyboard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2bj34LQtPjvtPNh9PSg6U_C8kIWoo9Rj7dgokIINwlEDsYTWhH_84nayuJPALmozgC7DPv6Zrbe_l5uxiyrSoJksyQywj-iBtPZeXsfCfoWwPP3w7ZPivojZapFahwYAm5H3B8oTL2TfnID75wKceB8J-dPH6ZKKettqeNlpuuPlBEY-yuYcf0sR0vxFhoVW2nowquwCD5ODrKmCEMWQsKrNSkWmFFCCm1XAx9i3b-FeuHEZxt3quyJTMCqZa1Dw2bIpzw1Ai9lA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-60"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects -->
+<section class="py-32 px-8 max-w-7xl mx-auto" id="work">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline text-4xl font-bold tracking-tight mb-4">Featured Projects</h2>
+<p class="text-on-surface-variant font-body">Selected works that define my standard for quality.</p>
+</div>
+<div class="hidden md:block h-px flex-1 mx-12 bg-gradient-to-r from-outline-variant/20 to-transparent"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<div class="group bg-surface-container rounded-xl overflow-hidden hover:bg-surface-container-high transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-video overflow-hidden">
+<img alt="Project One" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Sleek data visualization dashboard interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtQKhpg3hMx-zLgrxetc1qlkvgIHhpBafMW47R-YztQPif4o5eATJkdFQXmZEPQIBSzpgRQaNP88Qw0bGGhYfXtbXc2day-PZ4S2gFDjycEGiFVlI9CJxnQ1-HnryqtdTThpo7vjBVkn1d4plfJtyZ0LQPwRymJanxPqHhhrEJmKZkVFYWWZTUOhS9L_Y2VlOV8eQ9lszdzat5UT7FydAsDzwcuvzuDiEyclKNY_cQRALe4ocVzykhpQWSF0B7ijIKS0296myK8P4"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold uppercase tracking-widest rounded-full">React</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold uppercase tracking-widest rounded-full">D3.js</span>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-3">Lumina Dashboard</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">A high-fidelity analytics platform built for real-time monitoring of cloud infrastructure.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group/link" href="#">
+                            Case Study 
+                            <span class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">north_east</span>
+</a>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group bg-surface-container rounded-xl overflow-hidden hover:bg-surface-container-high transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-video overflow-hidden">
+<img alt="Project Two" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Minimalist mobile app design with glassmorphism" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8oOlRXpDVicxhuwyozVuIPsx7zvq1dbC3Td1LuBzqGVqjP9R1k_4qEOCcuYE9HsVR1UErAglmlzFweLP6w7j0hha1VGTqWMiLbfERY6erXA9xR48_NzEPfsBiex9Ax1ot9EE6BB2HJ9bRHsDTOeetkb_inhmQD49FD4i8Nv0W6lTuUYNGn3xqNXeVb88V0XEK7dpzuJCfi26PBgnD3Ch5fhuFS0UAZRnfNeotwpcDI3dzvi5eaU8_Z9Lu14Litjh6yS2jQdmbKb0"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold uppercase tracking-widest rounded-full">Next.js</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold uppercase tracking-widest rounded-full">Tailwind</span>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-3">Ether Studio</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">An editorial portfolio template for creative agencies focused on cinematic transitions.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group/link" href="#">
+                            Case Study 
+                            <span class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">north_east</span>
+</a>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="group bg-surface-container rounded-xl overflow-hidden hover:bg-surface-container-high transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-video overflow-hidden">
+<img alt="Project Three" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Abstract geometric 3D web interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHrrEp_MnSf3_utKo3CExvz24b88zg8rlAifH5sLPCBxaV-1qe86DvMiwka4kZxsUXUbIgH2TQnbqhNfyx7Q0v9stR0HmsSFH3SlRTugFQmqrYKPa6yKPNkwt1IvNDz5TLRzTLYII-SnUE-FEGNn6iej8FiAqjYo4O8EIl3Df3wSWsNRPsqW-E0ZAo4LAiEGjaFPEiHRsKQHlzEumx9bhILCKtRldbusE7Gmg-m2lOZgchlYJLCSSZdHz-H96dMpQaoQFCEMcwOYs"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold uppercase tracking-widest rounded-full">TypeScript</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[10px] font-bold uppercase tracking-widest rounded-full">Three.js</span>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-3">Vertex Interactive</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Pushing the boundaries of 3D on the web with optimized WebGL rendering and physics.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group/link" href="#">
+                            Case Study 
+                            <span class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">north_east</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills & Expertise -->
+<section class="py-32 bg-surface-container-lowest relative overflow-hidden" id="stack">
+<div class="absolute inset-0 opacity-5 pointer-events-none">
+<div class="grid grid-cols-6 h-full">
+<div class="border-r border-outline"></div>
+<div class="border-r border-outline"></div>
+<div class="border-r border-outline"></div>
+<div class="border-r border-outline"></div>
+<div class="border-r border-outline"></div>
+<div class="border-r border-outline"></div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="font-headline text-5xl font-bold tracking-tighter mb-8 leading-tight">
+                            Precision Tools for <br/>
+<span class="text-primary">Modern Problems</span>
+</h2>
+<p class="font-body text-on-surface-variant mb-12 text-lg leading-relaxed">
+                            I don't just use libraries; I master the underlying architecture to ensure scalable, maintainable, and highly performant applications.
+                        </p>
+<div class="grid grid-cols-2 gap-y-8 gap-x-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary p-2 bg-primary/10 rounded-lg">code</span>
+<span class="font-headline font-bold">JavaScript / TS</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary p-2 bg-primary/10 rounded-lg">architecture</span>
+<span class="font-headline font-bold">React Architecture</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary p-2 bg-primary/10 rounded-lg">palette</span>
+<span class="font-headline font-bold">UI/UX Design</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary p-2 bg-primary/10 rounded-lg">speed</span>
+<span class="font-headline font-bold">Performance Opt</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-4">
+<!-- Bento Grid Skills -->
+<div class="col-span-2 bg-surface-container p-8 rounded-xl flex flex-col justify-between aspect-square md:aspect-auto">
+<span class="material-symbols-outlined text-4xl text-primary">html</span>
+<span class="font-headline text-xl font-bold">HTML5 / Semantic</span>
+</div>
+<div class="bg-surface-container p-8 rounded-xl flex flex-col justify-center items-center">
+<span class="material-symbols-outlined text-3xl mb-4">css</span>
+<span class="font-headline font-bold">CSS3</span>
+</div>
+<div class="bg-surface-container p-8 rounded-xl flex flex-col justify-center items-center">
+<span class="material-symbols-outlined text-3xl mb-4">rebase_edit</span>
+<span class="font-headline font-bold">Git</span>
+</div>
+<div class="col-span-2 bg-gradient-to-br from-primary/20 to-primary-container/20 p-8 rounded-xl backdrop-blur-sm border border-primary/10">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">auto_awesome</span>
+<h4 class="font-headline font-bold text-xl mb-2">Advanced Styling</h4>
+<p class="text-xs text-on-surface-variant">Tailwind CSS, Framer Motion, GSAP</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reach / Contact -->
+<section class="py-40 px-8 max-w-7xl mx-auto text-center" id="reach">
+<h2 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter mb-12">Let's build <br/> something <span class="text-primary-container">extraordinary</span>.</h2>
+<div class="flex flex-col md:flex-row justify-center items-center gap-8">
+<a class="bg-white text-black px-12 py-5 rounded-md font-bold text-xl hover:bg-primary-container transition-colors" href="mailto:hello@curator.dev">
+                    Start a Conversation
+                </a>
+<div class="flex gap-4">
+<a class="w-14 h-14 rounded-full border border-outline/30 flex items-center justify-center hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined">link</span>
+</a>
+<a class="w-14 h-14 rounded-full border border-outline/30 flex items-center justify-center hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined">terminal</span>
+</a>
+<a class="w-14 h-14 rounded-full border border-outline/30 flex items-center justify-center hover:bg-surface-container-high transition-all" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0E0E0E] w-full py-16 px-8 relative before:content-[''] before:absolute before:top-0 before:left-0 before:w-full before:h-px before:bg-gradient-to-r before:from-transparent before:via-[#3B494C]/20 before:to-transparent">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+<div>
+<div class="text-xl font-['Space_Grotesk'] text-[#F0F4F5] mb-4">The Curator</div>
+<p class="font-['Inter'] text-sm leading-relaxed text-[#849396] max-w-xs">
+                    Architecting the future of the web, one pixel at a time. Available for select freelance opportunities.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+<div class="flex flex-col gap-4">
+<span class="font-headline font-bold text-xs uppercase tracking-widest text-outline">Social</span>
+<a class="text-[#849396] hover:text-[#00E5FF] transition-colors duration-300" href="#">LinkedIn</a>
+<a class="text-[#849396] hover:text-[#00E5FF] transition-colors duration-300" href="#">GitHub</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-headline font-bold text-xs uppercase tracking-widest text-outline">Journal</span>
+<a class="text-[#849396] hover:text-[#00E5FF] transition-colors duration-300" href="#">Layers</a>
+<a class="text-[#849396] hover:text-[#00E5FF] transition-colors duration-300" href="#">Read.cv</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-outline-variant/5">
+<p class="font-['Inter'] text-xs text-[#849396]">© 2024 Architected by The Digital Curator. Built with Precision.</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-[#1C1B1B]/80 backdrop-blur-lg border-t border-[#3B494C]/15 rounded-t-3xl md:hidden shadow-[0_-10px_30px_rgba(0,229,255,0.05)]">
+<div class="flex justify-around items-center w-full px-4 pb-6 pt-3">
+<a class="flex flex-col items-center justify-center bg-[#00E5FF]/10 text-[#00E5FF] rounded-xl px-4 py-2 scale-98 active:scale-95 transition-all cubic-bezier(0.2,0,0,1)" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#849396] px-4 py-2 active:bg-[#2A2A2A] scale-98 active:scale-95 transition-all cubic-bezier(0.2,0,0,1)" href="#work">
+<span class="material-symbols-outlined">tactic</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Work</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#849396] px-4 py-2 active:bg-[#2A2A2A] scale-98 active:scale-95 transition-all cubic-bezier(0.2,0,0,1)" href="#stack">
+<span class="material-symbols-outlined">layers</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Stack</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#849396] px-4 py-2 active:bg-[#2A2A2A] scale-98 active:scale-95 transition-all cubic-bezier(0.2,0,0,1)" href="#reach">
+<span class="material-symbols-outlined">alternate_email</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest">Reach</span>
+</a>
+</div>
+</nav>
+</body></html>
